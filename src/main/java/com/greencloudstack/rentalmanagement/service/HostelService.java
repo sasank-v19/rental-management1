@@ -17,11 +17,11 @@ public class HostelService {
         this.repository = repository;
     }
     public Hostel createHostel(Hostel hostel){
+
         return repository.save(hostel);
     }
     public List<Hostel> getAllHostels(){
 
         return repository.findAll();
     }
-
 }
